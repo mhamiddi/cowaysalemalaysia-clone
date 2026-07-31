@@ -1,0 +1,144 @@
+[
+  {
+    "label": "Utama",
+    "href": "/"
+  },
+  {
+    "label": "Penapis Air",
+    "href": "/penapis-air/",
+    "children": [
+      {
+        "label": "Villaem 3",
+        "href": "/products/coway-villaem-3/"
+      },
+      {
+        "label": "NeoN",
+        "href": "/products/coway-neon/"
+      },
+      {
+        "label": "Dazzie",
+        "href": "/products/coway-dazzie/"
+      },
+      {
+        "label": "AIS",
+        "href": "/products/coway-ais/"
+      },
+      {
+        "label": "Neo Plus",
+        "href": "/products/coway-neo-plus/"
+      },
+      {
+        "label": "Ombak",
+        "href": "/products/coway-ombak/"
+      },
+      {
+        "label": "Cinnamon",
+        "href": "/products/coway-cinnamon/"
+      },
+      {
+        "label": "Glaze",
+        "href": "/products/coway-glaze/"
+      },
+      {
+        "label": "Inception",
+        "href": "/products/coway-inception/"
+      },
+      {
+        "label": "Core Plus",
+        "href": "/products/coway-core-plus/"
+      },
+      {
+        "label": "Lucy Plus",
+        "href": "/products/coway-lucy-plus/"
+      },
+      {
+        "label": "Harry",
+        "href": "/products/coway-harry/"
+      }
+    ]
+  },
+  {
+    "label": "Peti Sejuk",
+    "href": "/peti-sejuk-coway/",
+    "children": [
+      {
+        "label": "2 Pintu",
+        "href": "/products/peti-sejuk-2-pintu/"
+      },
+      {
+        "label": "4 Pintu",
+        "href": "/products/peti-sejuk-4-pintu/"
+      }
+    ]
+  },
+  {
+    "label": "Penapis Udara",
+    "href": "/penapis-udara/",
+    "children": [
+      {
+        "label": "Storm 2",
+        "href": "/products/coway-storm-2/"
+      },
+      {
+        "label": "Noble",
+        "href": "/products/coway-noble/"
+      },
+      {
+        "label": "Lombok 3",
+        "href": "/products/coway-lombok-3/"
+      },
+      {
+        "label": "Tuba",
+        "href": "/products/coway-tuba/"
+      }
+    ]
+  },
+  {
+    "label": "Aircond",
+    "href": "/penyaman-udara/",
+    "children": [
+      {
+        "label": "F-Series",
+        "href": "/products/coway-aircond/"
+      },
+      {
+        "label": "P-Series",
+        "href": "/products/p-series-aircond/"
+      }
+    ]
+  },
+  {
+    "label": "Washer Dryer",
+    "href": "/products/washer-dryer/"
+  },
+  {
+    "label": "Berex",
+    "href": "/berex-coway/",
+    "children": [
+      {
+        "label": "Mine",
+        "href": "/products/mine/"
+      },
+      {
+        "label": "Pebble",
+        "href": "/products/pebble/"
+      },
+      {
+        "label": "Kerusi Urut",
+        "href": "/products/coway-kerusi-urut/"
+      },
+      {
+        "label": "Katil Urut",
+        "href": "/products/katil-urut/"
+      },
+      {
+        "label": "Tilam Prime Lite",
+        "href": "/products/coway-tilam-prime-lite-series/"
+      },
+      {
+        "label": "Tilam Prime 2",
+        "href": "/products/coway-tilam-prime-2-series/"
+      }
+    ]
+  }
+]
